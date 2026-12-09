@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{AB591006-36C8-5A30-984D-A5F343F50126}
 AppName=Peakwise
 AppVersion={#AppVersion}
 AppVerName=Peakwise {#AppVersion}
